@@ -1,29 +1,60 @@
-header {
-    background-color: #183C63;
-    color: #FFFFFF;
-    text-align: center;
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 16px;
-}
 
-main {
-    background-color: #FFFFFF;
-    color: #183C63;
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 16px;
-}
+}<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Artigo</title>
+    <style>
+        header {
+            background-color: #183C63;
+            color: #FFFFFF;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
 
-article {
-    display: flex;
-}
+        main {
+            background-color: #FFFFFF;
+            color: #183C63;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
 
-img {
-    width: 80px;
-    height: 80px;
-}
+        article {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
 
-.artigo-autor {
-    font-weight: bold;
-}
+        img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Meu Blog</h1>
+    </header>
+
+    <main>
+        <article>
+            <img src="https://via.placeholder.com/80" alt="Foto do Autor">
+            <div>
+                <p class="artigo-autor">Nome do Autor</p>
+                <p>Este é o conteúdo do artigo ou a biografia do autor.</p>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
